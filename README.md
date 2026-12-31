@@ -111,7 +111,7 @@ Screenshots and demonstrations of actual application functionality will be added
 
 I'm interested in connecting with freight forwarding companies, logistics professionals, potential pilot users, technology partners and organisations interested in improving logistics documentation and operational workflows.
 
-**Developer:** Tobenna
+**Developer:** Ilesanmi Oluwatobiloba
 
 - [GitHub Profile](https://github.com/tobentra32)
 - [LinkedIn](https://www.linkedin.com/in/oluwatobiloba01)
